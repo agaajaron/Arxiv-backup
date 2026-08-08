@@ -4,9 +4,7 @@
 
 ---
 
-## What do I do
-
-I build systems where physical laws and machine learning meet — from writing the equations to deploying the models in production.
+## What do I do: from writing the equations to deploying the models in production.
 
 **Scientific computing & scientific programming**
 Numerical methods for PDEs (FEM, FDM, Fourier, multigrid), HPC simulation pipelines (MPI, OpenMP, CUDA), and 15+ years translating physics into code. TDSE solvers, quantum chemistry (GAMESS, Molpro), strong-field dynamics, and Monte Carlo methods for Feynman path integrals.
